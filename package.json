@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@notionhq/client": "^5.22.0",
+    "three": "^0.184.0"
+  }
+}
